@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info Negara Dunia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div class="search-section">
+            <div id="globe-icon" class="globe-container">
+                <i class="fa-solid fa-earth-americas"></i>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="input-negara" placeholder="Cari negara..." autocomplete="off">
+                <button onclick="cariNegara()"><i class="fa-solid fa-magnifying-glass"></i></button>
+                
+                <ul id="saran-pencarian" class="list-saran"></ul>
+            </div>
+        </div>
+
+        <div id="result-container" class="result-layout" style="display: none;">
+            
+            <div class="split-view">
+                
+                <div class="left-column">
+                    <div class="flag-wrapper">
+                        <img id="img-bendera" src="" alt="Bendera">
+                    </div>
+                    
+                    <div class="data-list">
+                        <div class="data-row">
+                            <span class="label">Ibu kota :</span>
+                            <span class="value" id="val-capital">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="label">Wilayah :</span>
+                            <span class="value" id="val-region">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="label">Mata Uang :</span>
+                            <span class="value" id="val-currency">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="label">Kode Mata Uang :</span>
+                            <span class="value" id="val-code">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="label">Populasi :</span>
+                            <span class="value" id="val-pop">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="label">Pertumbuhan GDP :</span>
+                            <span class="value" id="val-gdp">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="right-column">
+                    <div class="scenery-wrapper">
+                        <img id="img-scenery" src="" alt="Pemandangan">
+                        <div class="img-caption">Gambar Pemandangan / Ikon Negara</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom-section">
+                <h3>Detail Informasi</h3>
+                <p id="val-desc">Keterangan negara akan muncul di sini...</p>
+            </div>
+
+        </div>
+
+        <div id="status-msg"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
